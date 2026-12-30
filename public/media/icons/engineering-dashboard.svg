@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 324" width="880" height="324" role="img" aria-label="FRAME.SYNC Engineering Focus Dashboard">
+  <rect width="880" height="324" rx="12" fill="#050914" stroke="#1f3361" stroke-width="1.5"/>
+  <rect x="24" y="16" width="832" height="34" rx="6" fill="#0a1024" stroke="#1f3361" stroke-width="1"/>
+  <circle cx="42" cy="33" r="4" fill="#22e58b"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+  <text x="56" y="37" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#00e5ff">FRAME.SYNC // ENGINEERING FOCUS TELEMETRY</text>
+  <text x="840" y="37" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#8ea3c7">NO FAKE % · LEARNING STATUS ONLY</text>
+  
+      <g transform="translate(24,62)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#00e5ff"/>
+        <circle cx="20" cy="25" r="4.5" fill="#00e5ff">
+          <animate attributeName="opacity" values="1;0.35;1" dur="1.60s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">RTL DESIGN</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Verilog-2001 FSMs, ALU, RAM, Arbiter</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#00e5ff" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#00e5ff">ACTIVE</text>
+      </g>
+
+      <g transform="translate(450,62)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#9b5cff"/>
+        <circle cx="20" cy="25" r="4.5" fill="#9b5cff">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.05s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">VLSI / ASIC</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Yosys, OpenLane, Sky130 Flow</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#9b5cff" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#9b5cff">LEARNING</text>
+      </g>
+
+      <g transform="translate(24,124)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#3b82f6"/>
+        <circle cx="20" cy="25" r="4.5" fill="#3b82f6">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.50s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">SYSTEMVERILOG</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Interfaces, Assertions &amp; Verification</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#3b82f6" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#3b82f6">LEARNING</text>
+      </g>
+
+      <g transform="translate(450,124)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#22e58b"/>
+        <circle cx="20" cy="25" r="4.5" fill="#22e58b">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.95s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">FPGA DESIGN</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Xilinx Vivado, Basys 3 Targets</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#22e58b" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#22e58b">ACTIVE</text>
+      </g>
+
+      <g transform="translate(24,186)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#00e5ff"/>
+        <circle cx="20" cy="25" r="4.5" fill="#00e5ff">
+          <animate attributeName="opacity" values="1;0.35;1" dur="1.60s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">DSP &amp; MATLAB</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">PCM, DPCM, DM, Companding, FFT</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#00e5ff" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#00e5ff">ACTIVE</text>
+      </g>
+
+      <g transform="translate(450,186)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#e040fb"/>
+        <circle cx="20" cy="25" r="4.5" fill="#e040fb">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.05s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">PCB DESIGN</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Altium Designer &amp; KiCad Layouts</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#e040fb" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#e040fb">EXPLORING</text>
+      </g>
+
+      <g transform="translate(24,248)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#fbbf24"/>
+        <circle cx="20" cy="25" r="4.5" fill="#fbbf24">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.50s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">SOC ARCHITECTURE</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Datapath, Buses, Memory &amp; CPU</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#fbbf24" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#fbbf24">PLANNING</text>
+      </g>
+
+      <g transform="translate(450,248)">
+        <rect width="406" height="50" rx="8" fill="#0a1024" stroke="#1f3361" stroke-width="1.2"/>
+        <rect x="0" y="8" width="3" height="34" rx="1.5" fill="#9b5cff"/>
+        <circle cx="20" cy="25" r="4.5" fill="#9b5cff">
+          <animate attributeName="opacity" values="1;0.35;1" dur="2.95s" repeatCount="indefinite"/>
+        </circle>
+        <text x="36" y="22" font-family="'JetBrains Mono', monospace" font-size="12.5" font-weight="700" fill="#e6f1ff">UVM VERIFICATION</text>
+        <text x="36" y="38" font-family="'JetBrains Mono', monospace" font-size="10.2" fill="#8ea3c7">Testbenches, Scoreboards &amp; Coverage</text>
+        <rect x="306" y="13" width="84" height="24" rx="5" fill="#050914" stroke="#9b5cff" stroke-width="1" opacity="0.9"/>
+        <text x="348" y="29" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#9b5cff">EXPLORING</text>
+      </g>
+</svg>

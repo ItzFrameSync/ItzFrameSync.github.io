@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="FRAME.SYNC 10-Step Learning Roadmap">
+  <rect width="880" height="250" rx="12" fill="#050914" stroke="#1f3361" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#00e5ff">FRAME.SYNC // LEARNING ROADMAP (STAGES 01 → 10)</text>
+  <text x="852" y="34" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="10" fill="#8ea3c7">ONGOING STUDENT JOURNEY</text>
+  <!-- Continuous S-curve bus trace -->
+  <path d="M90 96 L790 96 Q825 96 825 141 Q825 186 790 186 L90 186" fill="none" stroke="#1f3361" stroke-width="3" stroke-linecap="round"/>
+  <path d="M90 96 L790 96 Q825 96 825 141 Q825 186 790 186 L90 186" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="10 14" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="48;0" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+  
+      <g transform="translate(90,96)">
+        <circle r="17" fill="#0a1024" stroke="#22e58b" stroke-width="2"/>
+        <circle r="11" fill="#22e58b" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.0s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">01</text>
+        <text y="-28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">Digital Logic Design</text>
+      </g>
+
+      <g transform="translate(265,96)">
+        <circle r="17" fill="#0a1024" stroke="#22e58b" stroke-width="2"/>
+        <circle r="11" fill="#22e58b" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">02</text>
+        <text y="-28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">Verilog</text>
+      </g>
+
+      <g transform="translate(440,96)">
+        <circle r="17" fill="#0a1024" stroke="#00e5ff" stroke-width="2"/>
+        <circle r="11" fill="#00e5ff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">03</text>
+        <text y="-28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">SystemVerilog</text>
+      </g>
+
+      <g transform="translate(615,96)">
+        <circle r="17" fill="#0a1024" stroke="#00e5ff" stroke-width="2"/>
+        <circle r="11" fill="#00e5ff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">04</text>
+        <text y="-28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">RTL Verification</text>
+      </g>
+
+      <g transform="translate(790,96)">
+        <circle r="17" fill="#0a1024" stroke="#00e5ff" stroke-width="2"/>
+        <circle r="11" fill="#00e5ff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="3.6s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">05</text>
+        <text y="-28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">ASIC Design Flow</text>
+      </g>
+
+      <g transform="translate(790,186)">
+        <circle r="17" fill="#0a1024" stroke="#00e5ff" stroke-width="2"/>
+        <circle r="11" fill="#00e5ff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.0s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">06</text>
+        <text y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">FPGA Development</text>
+      </g>
+
+      <g transform="translate(615,186)">
+        <circle r="17" fill="#0a1024" stroke="#9b5cff" stroke-width="2"/>
+        <circle r="11" fill="#9b5cff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">07</text>
+        <text y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">Computer Architecture</text>
+      </g>
+
+      <g transform="translate(440,186)">
+        <circle r="17" fill="#0a1024" stroke="#9b5cff" stroke-width="2"/>
+        <circle r="11" fill="#9b5cff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">08</text>
+        <text y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">SoC Design</text>
+      </g>
+
+      <g transform="translate(265,186)">
+        <circle r="17" fill="#0a1024" stroke="#9b5cff" stroke-width="2"/>
+        <circle r="11" fill="#9b5cff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">09</text>
+        <text y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">UVM</text>
+      </g>
+
+      <g transform="translate(90,186)">
+        <circle r="17" fill="#0a1024" stroke="#9b5cff" stroke-width="2"/>
+        <circle r="11" fill="#9b5cff" opacity="0.16">
+          <animate attributeName="r" values="8;13;8" dur="3.6s" repeatCount="indefinite"/>
+        </circle>
+        <text y="4" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" fill="#e6f1ff">10</text>
+        <text y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#dce7f7">Advanced VLSI</text>
+      </g>
+  <g transform="translate(28, 232)" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#8ea3c7">
+    <circle cx="6" cy="-3" r="4" fill="#22e58b"/><text x="16" y="0">Hands-on projects built</text>
+    <circle cx="176" cy="-3" r="4" fill="#00e5ff"/><text x="186" y="0">Active learning focus</text>
+    <circle cx="346" cy="-3" r="4" fill="#9b5cff"/><text x="356" y="0">Planned exploration track</text>
+  </g>
+</svg>
